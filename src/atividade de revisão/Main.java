@@ -26,13 +26,11 @@ public class Main {
             funcionarios.add(new Funcionario(matricula, nome, salario));
         }
 
-        // 1. Exibir todos os funcionários
         System.out.println("\n=== Funcionários cadastrados ===");
         for (Funcionario f : funcionarios) {
             System.out.println(f);
         }
 
-        // 2. Buscar por matrícula
         System.out.print("\nDigite a matrícula para buscar: ");
         int busca = sc.nextInt();
         Funcionario encontrado = null;
@@ -48,7 +46,6 @@ public class Main {
             System.out.println("Nenhum funcionário com a matrícula " + busca + ".");
         }
 
-        // 3. Média salarial
         if (!funcionarios.isEmpty()) {
             double soma = 0;
             for (Funcionario f : funcionarios) {
@@ -57,7 +54,6 @@ public class Main {
             System.out.println("\nMédia salarial: R$ "
                     + String.format("%.2f", soma / funcionarios.size()));
 
-            // 4. Maior salário
             Funcionario maior = funcionarios.get(0);
             for (Funcionario f : funcionarios) {
                 if (f.getSalario() > maior.getSalario()) {
